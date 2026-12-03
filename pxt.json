@@ -2,7 +2,6 @@
   "name": "pxt-microbot",
   "version": "1.0.0",
   "description": "Controls for CutebotPro cars",
-  "icon": "https://github.com/SamMahan/simplified-cutebot-pro/blob/master/icon.png?raw=true",
   "license": "MIT",
   "dependencies": {
     "core": "*",
