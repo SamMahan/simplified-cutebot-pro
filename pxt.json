@@ -1,7 +1,7 @@
 {
   "name": "pxt-cartools",
   "version": "1.0.0",
-  "description": "Car Tools",
+  "description": "Controls for CutebotPro cars",
   "license": "MIT",
   "dependencies": {
     "core": "*",
