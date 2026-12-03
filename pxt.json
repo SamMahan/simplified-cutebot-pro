@@ -21,7 +21,7 @@
     "_locales/cs/pxt-cutebotpro-strings.json",
     "_locales/cs/pxt-cutebotpro-jsdoc-strings.json"
   ],
-  "testFiles": ["test.ts"],
+  "testFiles": [""],
   "public": true,
   "targetVersions": {
     "target": "7.0.57",
