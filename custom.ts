@@ -1,4 +1,5 @@
-namespace CarTools {
+//% icon="\uf48b"
+namespace MicroBot {
   export enum TurnDirection {
     left = CutebotProTurn.Left,
     right = CutebotProTurn.Right,
