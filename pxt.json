@@ -1,6 +1,6 @@
 {
   "name": "pxt-microbot",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Controls for CutebotPro cars",
   "license": "MIT",
   "dependencies": {
