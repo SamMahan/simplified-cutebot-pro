@@ -11,69 +11,69 @@ enum CutebotProPIN {
 }
 
 enum CutebotProWheel {
-  //%block="left wheel"
+  //%block-deprecated="left wheel"
   LeftWheel = 1,
-  //%block="right wheel"
+  //%block-deprecated="right wheel"
   RightWheel = 2,
-  //%block="all wheel"
+  //%block-deprecated="all wheel"
   AllWheel = 3,
 }
 
 enum CutebotProMotors {
-  //% block="left wheel"
+  //% block-deprecated="left wheel"
   M1 = 1,
-  //% block="right wheel"
+  //% block-deprecated="right wheel"
   M2 = 2,
-  //% block="all wheel"
+  //% block-deprecated="all wheel"
   ALL = 3,
 }
 
 enum CutebotProMotors1 {
-  //% block="left wheel"
+  //% block-deprecated="left wheel"
   M1 = 1,
-  //% block="right wheel"
+  //% block-deprecated="right wheel"
   M2 = 2,
 }
 
 enum CutebotProDir {
-  //% block="rotate forward"
+  //% block-deprecated="rotate forward"
   CW = 1,
-  //% block="backward"
+  //% block-deprecated="backward"
   CCW = 2,
 }
 
 enum CutebotProServoIndex {
-  //% block="S1"
+  //% block-deprecated="S1"
   S1 = 1,
-  //% block="S2"
+  //% block-deprecated="S2"
   S2 = 2,
-  //% block="S3"
+  //% block-deprecated="S3"
   S3 = 3,
-  //% block="S4"
+  //% block-deprecated="S4"
   S4 = 4,
 }
 
 enum CutebotProRGBLight {
-  //%block="left RGB"
+  //%block-deprecated="left RGB"
   RGBL = 2,
-  //%block="right RGB"
+  //%block-deprecated="right RGB"
   RGBR = 1,
-  //%block="all RGB lights"
+  //%block-deprecated="all RGB lights"
   RGBA = 3,
 }
 
 enum CutebotProPatrol {
-  //% block="L1"
+  //% block-deprecated="L1"
   L1 = 1,
-  //%block="L2"
+  //%block-deprecated="L2"
   L2 = 2,
-  //%block="L3"
+  //%block-deprecated="L3"
   L3 = 5,
-  //%block="R1"
+  //%block-deprecated="R1"
   R1 = 3,
-  //%block="R2"
+  //%block-deprecated="R2"
   R2 = 4,
-  //%block="R3"
+  //%block-deprecated="R3"
   R3 = 6,
 }
 
@@ -83,166 +83,166 @@ enum CutebotProPID {
 }
 
 enum CutebotProDistanceUnits {
-  //%block="cm"
+  //%block-deprecated="cm"
   Cm = 0,
-  //%block="inch"
+  //%block-deprecated="inch"
   Ft = 1,
 }
 
 enum CutebotProAngleUnits {
-  //%block="angle"
+  //%block-deprecated="angle"
   Angle = 0,
-  //%block="circle"
+  //%block-deprecated="circle"
   Circle = 1,
 }
 
 enum CutebotProOrientation {
-  //%block="forward"
+  //%block-deprecated="forward"
   Advance = 1,
-  //%block="reverse"
+  //%block-deprecated="reverse"
   Retreat = 0,
 }
 
 enum CutebotProSpeedUnits {
-  //%block="cm/s"
+  //%block-deprecated="cm/s"
   Cms = 0,
-  //%block="inch/s"
+  //%block-deprecated="inch/s"
   Ins = 1,
 }
 
 enum CutebotProTurn {
-  //%block="turn left"
+  //%block-deprecated="turn left"
   Left = 0,
-  //%block="turn right"
+  //%block-deprecated="turn right"
   Right = 1,
-  //%block="turn left at place"
+  //%block-deprecated="turn left at place"
   LeftInPlace = 2,
-  //%block="turn right at place"
+  //%block-deprecated="turn right at place"
   RightInPlace = 3,
 }
 
 enum CutebotProAngle {
-  //%block="45°"
+  //%block-deprecated="45°"
   Angle45 = 45,
-  //%block="90°"
+  //%block-deprecated="90°"
   Angle90 = 90,
-  //%block="135°"
+  //%block-deprecated="135°"
   Angle135 = 135,
-  //%block="180°"
+  //%block-deprecated="180°"
   Angle180 = 180,
 }
 
 enum TrackbitStateType {
-  //% block="◌ ◌ ◌ ◌"
+  //% block-deprecated="◌ ◌ ◌ ◌"
   Tracking_State_0 = 0,
-  //% block="◌ ● ● ◌"
+  //% block-deprecated="◌ ● ● ◌"
   Tracking_State_1 = 6,
-  //% block="◌ ◌ ● ◌"
+  //% block-deprecated="◌ ◌ ● ◌"
   Tracking_State_2 = 4,
-  //% block="◌ ● ◌ ◌"
+  //% block-deprecated="◌ ● ◌ ◌"
   Tracking_State_3 = 2,
 
-  //% block="● ◌ ◌ ●"
+  //% block-deprecated="● ◌ ◌ ●"
   Tracking_State_4 = 9,
-  //% block="● ● ● ●"
+  //% block-deprecated="● ● ● ●"
   Tracking_State_5 = 15,
-  //% block="● ◌ ● ●"
+  //% block-deprecated="● ◌ ● ●"
   Tracking_State_6 = 13,
-  //% block="● ● ◌ ●"
+  //% block-deprecated="● ● ◌ ●"
   Tracking_State_7 = 11,
 
-  //% block="● ◌ ◌ ◌"
+  //% block-deprecated="● ◌ ◌ ◌"
   Tracking_State_8 = 1,
-  //% block="● ● ● ◌"
+  //% block-deprecated="● ● ● ◌"
   Tracking_State_9 = 7,
-  //% block="● ◌ ● ◌"
+  //% block-deprecated="● ◌ ● ◌"
   Tracking_State_10 = 5,
-  //% block="● ● ◌ ◌"
+  //% block-deprecated="● ● ◌ ◌"
   Tracking_State_11 = 3,
 
-  //% block="◌ ◌ ◌ ●"
+  //% block-deprecated="◌ ◌ ◌ ●"
   Tracking_State_12 = 8,
-  //% block="◌ ● ● ●"
+  //% block-deprecated="◌ ● ● ●"
   Tracking_State_13 = 14,
-  //% block="◌ ◌ ● ●"
+  //% block-deprecated="◌ ◌ ● ●"
   Tracking_State_14 = 12,
-  //% block="◌ ● ◌ ●"
+  //% block-deprecated="◌ ● ◌ ●"
   Tracking_State_15 = 10,
 }
 
 enum TrackbitType {
-  //% block="◌"
+  //% block-deprecated="◌"
   State_0 = 0,
-  //% block="●"
+  //% block-deprecated="●"
   State_1 = 1,
 }
 enum TrackbitChannel {
-  //% block="1"
+  //% block-deprecated="1"
   One = 1,
-  //% block="2"
+  //% block-deprecated="2"
   Two = 2,
-  //% block="3"
+  //% block-deprecated="3"
   Three = 3,
-  //% block="4"
+  //% block-deprecated="4"
   Four = 4,
 }
 
 enum ServoType {
-  //% block="180°"
+  //% block-deprecated="180°"
   Servo180 = 1,
-  //% block="270°"
+  //% block-deprecated="270°"
   Servo270 = 2,
-  //% block="360°"
+  //% block-deprecated="360°"
   Servo360 = 3,
 }
 
 enum SonarUnit {
-  //% block="cm"
+  //% block-deprecated="cm"
   Centimeters,
-  //% block="inches"
+  //% block-deprecated="inches"
   Inches,
 }
 
 enum CutbotProIRButtons {
-  //% block="off"
+  //% block-deprecated="off"
   Off = 1,
-  //% block="menu"
+  //% block-deprecated="menu"
   Menu = 2,
-  //% block="up"
+  //% block-deprecated="up"
   Up = 5,
-  //% block="left"
+  //% block-deprecated="left"
   Left = 8,
-  //% block="right"
+  //% block-deprecated="right"
   Right = 10,
-  //% block="down"
+  //% block-deprecated="down"
   Down = 13,
-  //% block="ok"
+  //% block-deprecated="ok"
   OK = 9,
-  //% block="plus"
+  //% block-deprecated="plus"
   Plus = 4,
-  //% block="minus"
+  //% block-deprecated="minus"
   Minus = 12,
-  //% block="back"
+  //% block-deprecated="back"
   Back = 6,
-  //% block="0"
+  //% block-deprecated="0"
   Zero = 14,
-  //% block="1"
+  //% block-deprecated="1"
   One = 16,
-  //% block="2"
+  //% block-deprecated="2"
   Two = 17,
-  //% block="3"
+  //% block-deprecated="3"
   Three = 18,
-  //% block="4"
+  //% block-deprecated="4"
   Four = 20,
-  //% block="5"
+  //% block-deprecated="5"
   Five = 21,
-  //% block="6"
+  //% block-deprecated="6"
   Six = 22,
-  //% block="7"
+  //% block-deprecated="7"
   Seven = 24,
-  //% block="8"
+  //% block-deprecated="8"
   Eight = 25,
-  //% block="9"
+  //% block-deprecated="9"
   Nine = 26,
 }
 
@@ -254,6 +254,7 @@ let distanceUnitsFlag = 0;
 let fourWayStateValue = 0;
 let pulseCntL = 0;
 let pulseCntR = 0;
+
 namespace CutebotPro {
   /**
    * PWM control the car to travel at a specific speed
