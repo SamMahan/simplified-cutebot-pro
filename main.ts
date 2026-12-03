@@ -261,8 +261,6 @@ namespace CutebotPro {
   /**
    * PID ON or OFF
    */
-  //% block="PID %PID"
-  //% weight=201
   /*export function PIDSwitch(pid: PID): void {
         let buf = pins.createBuffer(7);
         buf[0] = 0x99;
